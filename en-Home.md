@@ -10,9 +10,16 @@ Features that are worth to mention：
 ## Manual
 ### Usage
 * Basic Navigation
+  * [Start page](en-app-basic-start)
   * [Home page](en-app-basic-home)
   * [Book Info Page](en-app-basic-book-info-view)
   * [Content Reader](en-app-basic-content-reader)
+  * [Secret page](en-app-basic-secret)
+    * [Home page](en-app-basic-secret-home)
+    * [Member](en-app-secret-member)
+    * [Navigation pages](en-app-secret-nav)
+    * [Search](en-app-secret-search)
+    * [Bookshelf](en-app-secret-bookshelf)
 * [Settings](en-appset)
   * [Data](en-appset-data)
   * Themes
