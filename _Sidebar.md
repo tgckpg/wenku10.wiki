@@ -1,7 +1,7 @@
 * [English](en-home)
   * Basic Navigation
-    * [The Start page](en-app-basic-start)
-    * [The Home page](en-app-basic-home)
+    * [Start](en-app-basic-start)
+    * [Home](en-app-basic-home)
     * [Book Info View](en-book-info-view)
     * [Content Reader](en-content-reader)
   * [Spider](en-spider)
