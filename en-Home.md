@@ -26,7 +26,7 @@ Features that are worth to mention：
 1. [Checking out & compiling](en-doc-checkout-compile)
 2. [Implementing features](en-doc-impl)
   * [The libraries](en-doc-libs)
-    * [libeburc](en-doc-libs-libeburc)
+    * [libeburc](en-doc-libs-libeburc) - EBWin dictionary implementation
     * [libwenku8](en-doc-libs-libwenku8) - Core library of wenku10
       * [The _X_ Class](en-doc-libs-libwenku8-wenku8-Ext)
     * [libpenguin](en-doc-libs-libpenguin) - Base library of every project I made
