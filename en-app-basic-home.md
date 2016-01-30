@@ -11,8 +11,8 @@ There are several buttons on the toolbar, along with the searchbox at the button
 2. [Spider action](#importing-spider-script) - There are two action it's context menu which will be described in the dedicated spider section
 3. Process all - Process all files listed below
 4. [Open a txt directory](#importing-text-files) - Once a directory is selected, the underlying file will be scanned and put under the file list below.
-5. [Toggle bookshelf](#toggling-bookshelf) - it filters out the books you marked as favorites. No matter the source is available or not
-6. Settings
+5. [Toggle bookshelf](#toggling-bookshelf) - it filters out the books you marked as favourites. No matter the source is available or not
+6. [Settings](en-appset) - Go to the main settings
 
 ## Using the text reader
 
@@ -51,4 +51,8 @@ Yet the sample scripts can also be found under [wenku10-samples](https://github.
 
 ## Toggling bookshelf
 
-The bookshelf is just a marking that marks the basic book info and save it into a file. The file could then be synced to OneDrive. And 
+The bookshelf is just a marking that marks the basic book info and save it into a file. The file could then be synced to OneDrive. And even if the source does not exists. This item will persist until you manually unset it.
+
+To "put an item to bookshelf", simply just right click an item. Then click add to bookshelf then you are done! The item will have a heart shape and a tilted rectangle resembling a favourite book.
+
+![Favourite](https://tgckpg.github.io/wenku10/en-us/favourite.png)
