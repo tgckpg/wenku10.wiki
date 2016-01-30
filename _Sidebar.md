@@ -2,8 +2,8 @@
 ## Using wenku10
 ### Basic Navigation
 #### [The Start page](en-The-start-page)
-#### [The Home page](en-home-page)
-#### [Book Info View](en-Book-Info-View)
+#### [The Home page](en-app-basic-home)
+#### [Book Info View](en-book-info-view)
 #### [Content Reader](en-content-reader)
 ### [Spider](en-spider)
 ### [EBWin](en-ebwin)
