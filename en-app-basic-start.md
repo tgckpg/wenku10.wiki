@@ -1,3 +1,4 @@
+# Start
 ![The Start Page](https://tgckpg.github.io/wenku10/en-us/start-page.png)
 After restarting the app, you will be greeted with thi peculiar page that seems to does only two things.
 
