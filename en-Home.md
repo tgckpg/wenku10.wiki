@@ -35,6 +35,7 @@ Features that are worth to mention：
 ## For Tech Priest
 1. [Checking out & compiling](en-doc-checkout-compile)
 2. [Implementing features](en-doc-impl)
+  * [Class Structure](en-doc-basic-structure)
   * [The libraries](en-doc-libs)
     * [libeburc](en-doc-libs-libeburc) - EBWin dictionary implementation
     * [libwenku8](en-doc-libs-libwenku8) - Core library of wenku10
@@ -43,5 +44,4 @@ Features that are worth to mention：
       * [Logging](en-doc-Net-Astropenguin-Logging)
     * [libtaotu](en-doc-libs-libtaotu) - The spider
     * [libtranslate](en-doc-libs-libtranslate) - Text translation using native codes
-  * [Basic Structure](en-doc-basic-structure)
   * [Syntax & Coding style](en-doc-code-style)
