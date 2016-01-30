@@ -1,3 +1,5 @@
+# Home
+
 ![Home page](https://tgckpg.github.io/wenku10/en-us/home-page.png)
 This is the home page, at the beginning there is nothing interesting to see here as long as we didn't add any content yet. TBH, this app is straight "readonly-notepad with additional features" that aim be enhance txt reading experience.
 
