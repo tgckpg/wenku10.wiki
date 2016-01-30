@@ -20,6 +20,9 @@ Features that are worth to mention：
     * [Navigation pages](en-app-secret-nav)
     * [Search](en-app-secret-search)
     * [Bookshelf](en-app-secret-bookshelf)
+* Importing files
+  * [Text file format](en-doc-text-file-format)
+  * [Spider script](en-spider-import)
 * [Settings](en-appset)
   * [Data](en-appset-data)
   * Themes
