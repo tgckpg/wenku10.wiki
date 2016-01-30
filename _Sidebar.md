@@ -1,7 +1,7 @@
 # [English](en-home)
 ## Using wenku10
 ### Basic Navigation
-#### [The Start page](en-The-start-page)
+#### [The Start page](en-app-basic-start)
 #### [The Home page](en-app-basic-home)
 #### [Book Info View](en-book-info-view)
 #### [Content Reader](en-content-reader)
