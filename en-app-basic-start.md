@@ -60,7 +60,7 @@ Yes, please READ IT. Announcement are meant to be read as there is something I W
 　  
 　  
 　  
-But there's more! As you *doing something* on it you will notice the button start flashing as something will happen:
+But there's more! As you *do something* on it you will notice the button start flashing as something will happen:
 
 ![The Start Page](https://tgckpg.github.io/wenku10/en-us/start-flashing.gif)
 
