@@ -8,7 +8,7 @@ Features that are worth to mention：
 3. [OneDrive](en-onedrive) - Sync book titles, bookmarks and more.
 
 ## Manual
-### Pages
+### Usage
 * Basic Navigation
   * [Home page](en-app-basic-home)
   * [Book Info Page](en-app-basic-book-info-view)
