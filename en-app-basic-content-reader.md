@@ -36,12 +36,55 @@ The context menu of the paragraph currently holds 4 items:
 3. View horizontally - view this text horizontally, which is useful only on vertical layout.
 4. [Add Bookmark](#custom-bookmarks) - Create a custom bookmark
 
-#### Search Words
+## Functions
+Here's this list of feature that I feel the need to explain:
+
+* [Keyboard navigation](#keyboard-navigation)
+* [Scrolling inertia](#scrolling-inertia)
+* [Episode stepper](#episode-stepper)
+* [Search words](#search-words)
+* [Custom bookmarks](#custom-bookmarks)
+
+### Keyboard Navigation
+In PC, you can navigate the content by keyboard, here's the list of the command:
+
+```
+J/K                   Next/Previous paragraph
+Shift + J/K           Scroll Down/Up
+: / `                 Call out the main menu
+H / L
+    or                Next/Previous Chapter
+Shift + Left/Right
+```
+
+Suggestions are welcome!
+
+### Scrolling inertia
+Scrolling inertia sometimes called smooth scrolling in web design. But if you are not familiar with that term. It is a scrolling effect that keeps scrolling a bit more after you stop scrolling physically. I'd explain this better by showing you an animated gif:
+
+With inertia:
+
+![With inertia](https://tgckpg.github.io/wenku10/en-us/inertia-yes.gif)
+
+Without inertia:
+
+![Without inertia](https://tgckpg.github.io/wenku10/en-us/inertia-no.gif)
+
+In any UWP apps this inertia thing is enabled by default. The reason I made this button is because sometimes in mobile device the touch is getting too sensitive and makes it hard to scroll over the content.
+
+### Episode stepper
+When you click "back" on the content reader, you are not immediately bring back to last page. But instead it brings you to an interface that allows you to step through next/previous chapter by swiping left / right. Because of technical issues. I somehow couldn't apply gesture on this page( My guess is because it conflicts with the current UI components ). So this is a trade off of the swiping gesture.
+
+![Episode Stepper](https://tgckpg.github.io/wenku10/en-us/episode-stepper.png)
+
+Here you can navigate through either Volume or Chapter. To go to the next volume just swipe the top title to the left/right. To swipe through chapters just swipe the big rest of the area or click that chapter title.
+
+### Search Words
 Currently the dictionary is only supporting EBWin's CATALOG format dict. I am not planning to implement other format, ain't nobody got time fur that? But you are welcome to create your own implementation and submit merge request. Your name will be credited.
 
 For dictionary usage, please go to the [EBWin](en-ebwin) section.
 
-#### Custom bookmarks
+### Custom bookmarks
 You can set a custom bookmark via paragraph context menu, that is, by right clicking/press and hold a paragraph.
 
 ![Bookmark contextmenu](https://tgckpg.github.io/wenku10/en-us/bookmarks-context.png)
