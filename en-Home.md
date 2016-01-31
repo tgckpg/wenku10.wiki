@@ -17,7 +17,7 @@ Features that are worth to mention：
   * ???
 * Importing files
   * [Text file format](en-doc-text-file-format)
-  * [Spider script](en-spider-import)
+  * [Spider script](en-app-basic-home#importing-spider-script)
 * [Settings](en-appset)
   * [Storage](en-appset)
   * Appearance
