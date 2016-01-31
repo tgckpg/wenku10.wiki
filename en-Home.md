@@ -14,12 +14,7 @@ Features that are worth to mention：
   * [Home](en-app-basic-home)
   * [Book Info view](en-app-basic-book-info-view)
   * [Content Reader](en-app-basic-content-reader)
-  * [Secret](en-app-basic-secret)
-    * [Home](en-app-basic-secret-home)
-    * [Member](en-app-secret-member)
-    * [Navigation pages](en-app-secret-nav)
-    * [Search](en-app-secret-search)
-    * [Bookshelf](en-app-secret-bookshelf)
+  * ???
 * Importing files
   * [Text file format](en-doc-text-file-format)
   * [Spider script](en-spider-import)
