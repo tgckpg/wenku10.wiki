@@ -65,6 +65,6 @@ But there's more! As you *do something* on it you will notice the button start f
 
 ![The Start Page](https://tgckpg.github.io/wenku10/en-us/start-flashing.gif)
 
-If you are doing it right..[.](en-app-secret-home)
+If you are doing it right..[.](en-app-secret)
 
 So, whatever, let just press the [Start](en-app-basic-home) button now.
