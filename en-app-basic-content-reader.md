@@ -43,6 +43,7 @@ For dictionary usage, please go to the [EBWin](en-ebwin) section.
 
 #### Custom bookmarks
 You can set a custom bookmark via paragraph context menu, that is, by right clicking/press and hold a paragraph.
+
 ![Bookmark contextmenu](https://tgckpg.github.io/wenku10/en-us/bookmarks-context.png)
 
 After that a bookmark dialog will popup. It is recommended to set the name of the bookmark here as it is default to the whole paragraph, which sometimes the paragraph itself maybe too long to display. But we could be more creative than that right? Try using it as a place to jot notes... I don't know. May be what you think about this paragraph?
