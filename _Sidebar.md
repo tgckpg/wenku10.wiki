@@ -2,8 +2,8 @@
   * Basic Navigation
     * [Start](en-app-basic-start)
     * [Home](en-app-basic-home)
-    * [Book Info View](en-book-info-view)
-    * [Content Reader](en-content-reader)
+    * [Book Info View](en-app-basic-book-info-view)
+    * [Content Reader](en-app-basic-content-reader)
   * [Spider](en-spider)
   * [EBWin](en-ebwin)
   * [Secret mode](en-secret-mode)
