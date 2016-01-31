@@ -24,13 +24,13 @@ Features that are worth to mention：
   * [Text file format](en-doc-text-file-format)
   * [Spider script](en-spider-import)
 * [Settings](en-appset)
-  * [Data](en-appset-data)
-  * Themes
-    * [Content Reader](en-appset-theme-content-reader)
-    * [Theme](en-appset-theme-theme)
-    * [Layout](en-appset-theme-layout)
-  * [Language](en-appset-lang)
-  * [Advanced](en-appset-advanced)
+  * [Storage](en-appset)
+  * Appearance
+    * [Content Reader](en-appset-appr-content-reader)
+    * [Theme](en-appset-appr-theme)
+    * [Layout](en-appset-appr-layout)
+  * [Language](en-appset-language)
+  * [Advanced](en-appset)
 
 ## For Tech Priest
 1. [Checking out & compiling](en-doc-checkout-compile)
