@@ -10,3 +10,10 @@ git submodule update
 3. Once built, unload the unwanted libraries.
 4. Read the guidelines
 5. Write some codes!
+
+#### branches
+* `master` is the latest signed development branch
+* `unsigend-master` is the latest unsigned development branch
+* features & bugfixes please create a new branch from `unsigned-master`
+* The same applies to libraries.( Some libraries does not require signing. Thus there is no `unsigned-master`, so just checkout from master. )
+* testing channel will not be tagged. Only beta channel or production channel
