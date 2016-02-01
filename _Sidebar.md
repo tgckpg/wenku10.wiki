@@ -6,7 +6,6 @@
     * [Content Reader](en-app-basic-content-reader)
   * [Spider](en-spider)
   * [EBWin](en-ebwin)
-  * [Secret mode](en-secret-mode)
 * [日本語](ja-home)
   * [クモ](ja-spider)
 * [中文( 繁體 )](zh_tw-home)
