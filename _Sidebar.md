@@ -5,6 +5,7 @@
     * [Book Info View](en-app-basic-book-info-view)
     * [Content Reader](en-app-basic-content-reader)
   * [Spider](en-spider)
+  * [Spider - Advanced](en-spider-advanced)
   * [EBWin](en-ebwin)
 * [日本語](ja-home)
   * [クモ](ja-spider)
