@@ -11,6 +11,9 @@
 ## Scripting Guidelines
 Let's talk about the basics of the spider editor.
 
+### Advanced scripting
+For other unmentioned procedures, please head to [Advanced Spider](en-spider-advanced) section.
+
 ### Spider Editor
 ![Spider Editor](https://tgckpg.github.io/wenku10/en-us/spidercontext.png)  
 Enter the spider editor via the context menu shown from above  
