@@ -1,9 +1,9 @@
 # Start
 ![The Start Page](https://tgckpg.github.io/wenku10/en-us/start-page.png)
-After restarting the app, you will be greeted with thi peculiar page that seems to does only two things.
+After restarting the app, you will be greeted with this peculiar page that seems to does only two things.
 
 1. The big "Start" button brings you into the [home page](en-app-basic-home)
-2. To "i" button on the top left opens up the announcement dialog
+2. To "i" button on the top right opens up the announcement dialog
 
 ## Announcement dialog
 ![Announcement dialog](https://tgckpg.github.io/wenku10/en-us/announce-dialog.png)
