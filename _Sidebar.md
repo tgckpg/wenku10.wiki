@@ -10,3 +10,4 @@
 * [日本語](ja-home)
   * [クモ](ja-spider)
 * [中文( 繁體 )](zh_tw-home)
+* [中文( 简体 )](zh_cn-home)
