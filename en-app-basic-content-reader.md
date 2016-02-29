@@ -55,6 +55,7 @@ Shift + J/K           Scroll Down/Up
 H / L
     or                Next/Previous Chapter
 Shift + Left/Right
+Esc                   Go back to the previous pages
 ```
 
 Suggestions are welcome!

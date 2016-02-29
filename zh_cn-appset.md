@@ -3,13 +3,13 @@
 
 1. 资料
   * [失效] 缓存
-  * [插图](sc-appset-storage-illus)
+  * [插图](zh_cn-appset-storage-illus)
   * [失效] 预载
-  * [EBWin](sc-appset-storage-ebwin)
-  * [OneDrive](sc-appset-onedrive)
+  * [EBWin](zh_cn-appset-storage-ebwin)
+  * [OneDrive](zh_cn-appset-onedrive)
 2. 外观
-  * [正文](sc-appset-appr-content-reader)
-  * [主题](sc-appset-appr-theme)
-  * [排版](sc-appset-appr-layout)
-3. [语言](sc-appset-language)
+  * [正文](zh_cn-appset-appr-content-reader)
+  * [主题](zh_cn-appset-appr-theme)
+  * [排版](zh_cn-appset-appr-layout)
+3. [语言](zh_cn-appset-language)
 4. [失效] 高级
