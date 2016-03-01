@@ -6,13 +6,13 @@ This view consists of 3 parts. Which could be ordered or enabled individually vi
 2. [Comments](#comments) - Displays the comments ( not yet functional, currently disabled by default )
 3. [Table of contents](#table-of-contents) - The table of contents of the book
 
-## Info section
+### Info section
 Info page in default displays some basic information such as book title, number of views, total hits, last updated date, and more or less importantly the introduction of the book.*^
 
-## Comments
+### Comments
 Comments are comments. You can add / reply, duh.*
 
-## Table of contents
+### Table of contents
 It is the table of contents of the book. The upper row is Volume. Lowers are the episodes of that volume. There are currently 2 buttons on the sidebar.
 
 1. Jump to the auto anchor
