@@ -18,6 +18,18 @@ It is the table of contents of the book. The upper row is Volume. Lowers are the
 1. Jump to the auto anchor
 2. Sync custom bookmarks to OneDrive
 
+## Changing backgrounds
+As of version 1.2.6b, a custom background can be set on each section. Each section has 3 types of background choices available.
+
+### System Backgrounds ( default )
+System background are builtin backgrounds. Those can only be changed by me. The update frequency depends on how often I go outside and take pictures and how strong I am willing to share the images.
+
+### Preset Backgrounds
+The app will begin searching in the article ( assume that the article is already downloaded, otherwise there is no content to search ) for potential images. If a suitable image is found, it will be downloading the image and display it. Otherwise, fallback to *System Backgrounds*.
+
+### Custom Backgrounds
+Select a folder that contains the images. Image will be selected randomly each time you visit this page.
+
 
 ***
 [*] Functionalities will be implemented on future ( spider or local )  
