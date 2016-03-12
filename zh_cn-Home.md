@@ -3,29 +3,29 @@ wenku10 是一个简单，多用途的文本阅读器。它可以将格式化的
 
 值得一提的功能包括：
 
-1. [爬虫](sc-spider) - 利用自定义脚本抓取网站上的书籍；
-2. [EBWin](sc-ebwin) - 在阅读中即可查阅生词；
-3. [OneDrive 同步](sc-onedrive) - 一次同步，随处阅读。
+1. [爬虫](zh_cn-spider) - 利用自定义脚本抓取网站上的书籍；
+2. [EBWin](zh_cn-ebwin) - 在阅读中即可查阅生词；
+3. [OneDrive 同步](zh_cn-onedrive) - 一次同步，随处阅读。
 
 ## 使用说明
 ### 基本
 * 导航
-  * [起始页](sc-app-basic-start)
-  * [主页](sc-app-basic-home)
-  * [书籍信息页](sc-app-basic-book-info-view)
-  * [正文页](sc-app-basic-content-reader)
+  * [起始页](zh_cn-app-basic-start)
+  * [主页](zh_cn-app-basic-home)
+  * [书籍信息页](zh_cn-app-basic-book-info-view)
+  * [正文页](zh_cn-app-basic-content-reader)
   * ???
 * 导入文件
-  * [文本格式](sc-doc-text-file-format)
-  * [爬虫脚本](sc-app-basic-home#导入爬虫脚本)
-* [设置](sc-appset)
-  * [资料](sc-appset)
+  * [文本格式](zh_cn-doc-text-file-format)
+  * [爬虫脚本](zh_cn-app-basic-home#导入爬虫脚本)
+* [设置](zh_cn-appset)
+  * [资料](zh_cn-appset)
   * 外观
-    * [正文](sc-appset-appr-content-reader)
-    * [主题](sc-appset-appr-theme)
-    * [排版](sc-appset-appr-layout)
-  * [语言](sc-appset-language)
-  * [高级](sc-appset)
+    * [正文](zh_cn-appset-appr-content-reader)
+    * [主题](zh_cn-appset-appr-theme)
+    * [排版](zh_cn-appset-appr-layout)
+  * [语言](zh_cn-appset-language)
+  * [高级](zh_cn-appset)
 
 ## 进阶（暂时不提供中文版本）
 1. [签出&编译](en-doc-checkout-compile)
