@@ -41,7 +41,7 @@ From left to right, the controls are:
 
 Steps view provides a way to visualize the crawling procedures. Each step has its own action. But there are 4 actions that is likely used frequently.
 
-##### URL Definition - URL List
+#### URL Definition - URL List
 ![URL List](https://tgckpg.github.io/wenku10/en-us/urllist%20dialog.png)  
 
 URL list is a list of Url definitions than performs the download action base on the parameter given or defined in this step. It passes the downloaded contents to the next step.
