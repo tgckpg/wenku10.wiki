@@ -11,7 +11,7 @@
 ## 脚本指南
 来聊聊爬虫编辑器的基本操作吧。
 
-### 进阶脚本
+### 进阶
 如果需要更多信息，请移步[高级爬虫](en-spider-advanced)页面。
 
 ### 爬虫编辑器
@@ -74,36 +74,36 @@
 在创建项目时会先初始化一个容器，然后映射过程将利用已定义的模式来把对应的卷目/章节标题和参数放到创建的容器中。我们姑且称其为 TOC 容器。
 
 ![Marking process 2](https://tgckpg.github.io/wenku10/ja/markingzoomout.png)  
-This container is globally accessible by all steps following.、And each marker behind will try to trace back to this container and proceed with action. After the whole procedure is completed, a TOC is then constructed for use.
+此容器是可供全局使用的，后面的每一个标记都会尝试访问它并按要求处理信息。一旦全部处理完成，TOC 就会按预定使用目的编排内容。
 
-##### Async and sub-processes
+##### 异步操作与子进程
 ![Async and sub-processes](https://tgckpg.github.io/wenku10/ja/SyncAndAsyncSubprocess.png)
 
-Image of the Sync sub-process / Async sub-process. (Async sub-process is currently available on the marker step only. Sub-processes in other steps are synchronous)
+同步子进程与异步子进程的图片。（异步子进程目前仅在标记步骤中可用，其他步骤中的子进程都是同步操作的。）
 
-###### Sub-process
-Once you clicked the sub-process button. You will then be directed to the sub-process page.
+###### 子进程
+一旦单击“子进程”按钮，你会被直接引导进子进程页面。
 
-![Sub-process page](https://tgckpg.github.io/wenku10/en-us/subprocess.png)  
+![Sub-process page](https://tgckpg.github.io/wenku10/zh-cn/subprocess.png)  
 
-Note that the "Start" breadcrumb will also changed to "Start > step name".
+注意，导航栏的“Start”将会变为“Start > 当前步骤名称”。
 
-Sub-process is a procedure use the parent process as a starting point. Using the given parameters for further processing.
-For example, the chapter mappings uses the parameter passed from the parent process.( Generally the URL location of the chapter contents ). Then perform its own download / find / filter actions. (Please see the sample provided in [wenku10-samples](https://github.com/tgckpg/wenku10-samples) project. )
+子进程是利用父进程作为入口点的程序，为之后的处理使用给定的参数运行。
+举个例子，章节映射使用父进程传递来的参数（通常是本节内容的 URL 位置），接着执行它自己的下载/查找/过滤行为（可以在给出的范例 [wenku10-samples](https://github.com/tgckpg/wenku10-samples) 中查看）。
 
-###### Asynchronous sub-process
-It is not practical to download the entire collection of the title as it might take a very long time for it to download all the contents and parsing it if the title is a big series. So here comes the idea for asynchronous sub-process.
+###### 异步子进程
+因为完整下载所有内容并处理它们会花费大量时间，所以才有了编写异步子进程以避免不必要的操作这个想法。
 
 ![Spider processing](https://tgckpg.github.io/wenku10/ja/spiderprocessing.png)
 
-The *synchronous* sub-process will performs on the parsing stage before you can actually open it.
+*同步*子进程将会在你打开分析步骤前执行。
 
-In the other way around when the script contains a *synchronous* sub-process in chapter mappings.、It will actually download all chapters until then end. Please do not do this, this is both harmful to the web and takes your time. ( Me and the victims web master will frown upon you )
+从另一方面讲，如果章节映射脚本中包含一个*同步*子进程，它将会从头到尾下载所有内容。请不要这么做，这样会对网站服务器端造成极大问题（我和站长们挺头疼的）并浪费你的时间。
 
-So make the process *asynchronous* whenever it is possible! It saves your time and the bandwidth. The sub-process will begin on each chapter you clicked. That is, when you click the chapter, it runs the sub-process in the marker step( i.e. downloads this specific chapter and parse it for you ).
+所以无论如何都必须实现让进程能够*异步*操作，这能够节约时间和带宽，仅当你单击某个章节时子进程才会开始工作。也就是说，当你单击一个章节，程序才会在映射步骤中执行对应的子进程（例如下载特定章节并处理它）。
 
 ![The action of the sub-process](https://tgckpg.github.io/wenku10/ja/tocsubprocess.png)  
 
-However, the step chain can only carry 1 sub-process. When an async sub-process is defined in an async sub-process. Only the first sub-process chain will be taken action as the application does not know when to start the inner process. Please use it wisely.  
+然而，一个步骤链只能包含一个子进程。当定义了多个异步子进程时，因为应用不知道何时启动这些子进程，所以只有第一个会被执行。请小心使用。
 
-This is the end of the tutorial. Remember there is a handy test button on each of step. Please give suggestions if you can enhance the flow of script making. Thank you:)
+以上就是教程的全部内容。提示一下，最好在设置完每一步后执行测试检查脚本能否运行。如果你对操作流程有更好的建议请及时提出，谢谢:)
