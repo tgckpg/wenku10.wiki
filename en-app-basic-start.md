@@ -7,9 +7,7 @@ After restarting the app, you will be greeted with this peculiar page that seems
 
 ## Announcement dialog
 ![Announcement dialog](https://tgckpg.github.io/wenku10/en-us/announce-dialog.png)
-The announcement dialog will automatically popup whenever new announcement has been made. This only happens on application startup. So you would be bothered on every update I made and you'll need to tap/click the announcement item to dim it in order to mark as read. Otherwise it would popup every time as long as you didn't actually read it.
-
-Yes, please READ IT. Announcement are meant to be read as there is something I WANT you to know.
+The announcement bubble will flash if new items available ( not read ).
 　  
 　  
 　  
