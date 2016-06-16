@@ -66,6 +66,17 @@ return result;
 #### Asynchronous WAIT
 The WAIT magic return will tells the spider that the result is returned asynchronously. However, the current value of TTL of a script procedure is set to 6 seconds. If your script does not return a value in time. This script will be terminated.
 
+Here is an example on how to return result asynchronously.
+```JavaScript
+var result = "GGG";
+
+// Use the SetResult to return the asynchronous result to the spider
+setTimeout( () => { SetResult( result ) }, 1000 );
+
+// Tell the spider that this script is asynchronous.
+return "WAIT";
+```
+
 #### Exception Handling
 You can just throw an error like you did in every script. The error will be handled and transferred to the console.
 
