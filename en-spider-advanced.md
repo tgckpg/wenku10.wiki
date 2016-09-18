@@ -2,9 +2,16 @@
 This section we will talk about the remaining procedures that are not mentioned in general guide lines.
 
 1. [URL Generator](#url-generator)
-2. [Script](#script)
-3. [Result View](#result-view)
+1. [Script](#script)
+1. [Result View](#result-view)
+1. [Encoding](#encoding)
+1. [List Builder](en-spider-list-builder)
+1. [Parameter](en-spider-parameter)
 
+### Encoding
+![Encoding](https://tgckpg.github.io/wenku10/en-us/spider-encoding.png)
+
+Translates the result on previous step to target encoding
 
 ### URL Generator
 ![URL Generator](https://tgckpg.github.io/wenku10/en-us/url generator.png)

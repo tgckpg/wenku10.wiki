@@ -49,19 +49,30 @@ Here's this list of feature that I feel the need to explain:
 In PC, you can navigate the content by keyboard, here's the list of the command:
 
 ```
+Enter                 Start Reading ( EpStepper only )
 J/K                   Next/Previous paragraph
 Shift + J/K           Scroll Down/Up
 : / `                 Call out the main menu
 H / L
     or                Next/Previous Chapter
 Shift + Left/Right
-Esc                   Go back to the previous pages
+Esc / Backspace       Go back to the previous pages
 ```
 
 Suggestions are welcome!
 
+### Undo button
+![Undo button](https://tgckpg.github.io/wenku10/en-us/undo-button.gif)
+The primary pupose of this button is to undo the "Go to top / bottom" action as you accidentally clicked and lost your way through the content. How convenient!
+
+Undo button will appear when you tap / hover on the top right corner of the Content Reader. It will also appear for a while when you clicked tho "Go to top / bottom" button.
+
+### Clock
+![Clock](https://tgckpg.github.io/wenku10/en-us/clock.gif)
+Displays the current time. In mobile, there will also be a battery arc which represents the remaining battery.
+
 ### Scrolling inertia
-Scrolling inertia sometimes called smooth scrolling in web design. But if you are not familiar with that term. It is a scrolling effect that keeps scrolling a bit more after you stop scrolling physically. I'd explain this better by showing you an animated gif:
+Scrolling inertia is sometimes called smooth scrolling in web design. But if you are not familiar with that term. It is a scrolling effect that keeps scrolling a bit more after you stop scrolling physically. I'd explain this better by showing you an animated gif:
 
 With inertia:
 
@@ -71,30 +82,30 @@ Without inertia:
 
 ![Without inertia](https://tgckpg.github.io/wenku10/en-us/inertia-no.gif)
 
-In any UWP apps this inertia thing is enabled by default. The reason I made this button is because sometimes in mobile device the touch is getting too sensitive and makes it hard to scroll over the content.
+In any UWP apps this inertia thing is enabled by default. The reason I made this button is because sometimes in mobile device the touch is getting too sensitive thus making it hard to scroll over the content.
 
 ### Episode stepper
-When you click "back" on the content reader, you are not immediately bring back to last page. But instead it brings you to an interface that allows you to step through next/previous chapter by swiping left / right. Because of technical issues. I somehow couldn't apply gesture on this page( My guess is because it conflicts with the current UI components ). So this is a trade off of the swiping gesture.
+When you click the "back" button ( or Backspace on keyboard ) in Content Reader, you are bought to an interface that allows you to step through next/previous chapter by swiping left / right. Because of technical issues, I couldn't apply gesture on this page ( conflicts with the current UI components ). So this is a trade off for the swiping gesture.
 
 ![Episode Stepper](https://tgckpg.github.io/wenku10/en-us/episode-stepper.png)
 
 Here you can navigate through either Volume or Chapter. To go to the next volume just swipe the top title to the left/right. To swipe through chapters just swipe the big rest of the area or click that chapter title.
 
 ### Search Words
-Currently the dictionary is only supporting EBWin's CATALOG format dict. I am not planning to implement other format, ain't nobody got time fur that? But you are welcome to create your own implementation and submit merge request. Your name will be credited.
+Currently the dictionary is only supporting EBWin's CATALOG format dict. I am not planning to implement other format. ( ain't nobody got time fur that? ) But you are welcome to create your own implementation or submit merge request. Your name will be credited.
 
-For dictionary usage, please go to the [EBWin](en-ebwin) section.
+For dictionary usage, please head to [EBWin](en-ebwin) section.
 
 ### Custom bookmarks
-You can set a custom bookmark via paragraph context menu, that is, by right clicking/press and hold a paragraph.
+You can set a custom bookmarks via Paragraph Context Menu by either right clicking or press and hold a paragraph.
 
 ![Bookmark contextmenu](https://tgckpg.github.io/wenku10/en-us/bookmarks-context.png)
 
-After that a bookmark dialog will popup. It is recommended to set the name of the bookmark here as it is default to the whole paragraph, which sometimes the paragraph itself maybe too long to display. But we could be more creative than that right? Try using it as a place to jot notes... I don't know. May be what you think about this paragraph?
+A bookmark dialog will popup once selecting Add Bookmark. It is recommended to set the name of the bookmark here as the default name is the whole paragraph, which sometimes the paragraph might be too long to display. But we could be more creative than that right? You may use it as a place to jot notes ...
 
 ![Bookmark Dialog](https://tgckpg.github.io/wenku10/en-us/bookmarks-dialog.png)
 
-Oh right, you can also set the color of the bookmark here. Which would that be displayed with the paragraph's heading.
+You can also set the color of the bookmark here. Which would that be displayed with the paragraph's heading.
 
 ![Bookmarks](https://tgckpg.github.io/wenku10/en-us/bookmarks.png)
 

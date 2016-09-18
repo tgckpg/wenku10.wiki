@@ -2,9 +2,9 @@
 There are currently 4 section of settings. But most of them is now obsolete. BUT they will be reenacted again bit by bit. So it is better for me to tell you what's usable and what's not.
 
 1. Storage
-  * [obsolete] Cache
+  * [Cache](en-appset-storage-cache)
   * [illustration](en-appset-storage-illus)
-  * [obsolete] Preload
+  * [Preload](en-appset-storage-preload)
   * [EBWin](en-appset-storage-ebwin)
   * [OneDrive](en-appset-onedrive)
 2. Appearance
@@ -12,4 +12,4 @@ There are currently 4 section of settings. But most of them is now obsolete. BUT
   * [Theme](en-appset-appr-theme)
   * [Layout](en-appset-appr-layout)
 3. [Language](en-appset-language)
-4. [obsolete] Advanced
+4. [Advanced](en-appset-advanced)
