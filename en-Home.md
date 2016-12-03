@@ -11,7 +11,13 @@ Features that are worth to mention：
 ### Usage
 * Basic Navigation
   * [Start](en-app-basic-start)
-  * [Home](en-app-basic-home)
+  * Book Access
+    * [Local Documents](en-app-basic-local-documents)
+    * [Zone Spiders](en-app-basic-zone-spiders)
+    * [Book Spiders](en-app-basic-book-spiders)
+    * [Online Script Directory](en-app-basic-online-script-directory)
+  * [Book Info View](en-app-basic-book-info-view)
+    * [MS Cognitive Service](en-app-basic-info-cognitive-serv)
   * [Book Info view](en-app-basic-book-info-view)
   * [Content Reader](en-app-basic-content-reader)
   * ???
