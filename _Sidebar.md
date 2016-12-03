@@ -3,6 +3,7 @@
     * [Start](en-app-basic-start)
     * [Home](en-app-basic-home)
     * [Book Info View](en-app-basic-book-info-view)
+        * [MS Cognitive Service](en-app-basic-info-cognitive-serv)
     * [Content Reader](en-app-basic-content-reader)
   * [Spider](en-spider)
   * [Spider - Advanced](en-spider-advanced)
