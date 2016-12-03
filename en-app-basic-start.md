@@ -1,9 +1,7 @@
-# Start
-![The Start Page](https://tgckpg.github.io/wenku10/en-us/start-page.png)
-Press the center thing to continue.
+# Landing page
+![Landing Page](https://tgckpg.github.io/wenku10/en-us/start-page.png)
 
- - The purpose of this page is to reduce the CPU resources for constructing the [home page](en-app-basic-home)
- - Retrieving the announcement data was somewhat resources intensive
+This is the first page. Here you can have some featured scripts picked from Online Script Directory.
 
 ## Announcement dialog
 ![Announcement dialog](https://tgckpg.github.io/wenku10/en-us/announce-dialog.png)
