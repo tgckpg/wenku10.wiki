@@ -18,6 +18,12 @@ In [Content Reader](en-app-basic-content-reader), right click/press and hold the
 
 Highlight the words and it will automatically search the words for you. There is a know bug in mobile version that highlighting for the first time would not trigger the search. In this case just highlight it again and it will search.
 
+### Can't install dictionaries / dictionary does not work?
+The supported formats are currently EPWING and PLAIN format. ebz is also supported.
+
+#### Searches return 0 results all the time.
+For compressed version, using "Speed up index searching" will make the dictionary fail. Currently, I haven't figure out how to implements speed-up index yet. So try disabling speed-up via ebshrink:
+
 ![Do not use speed up](https://tgckpg.github.io/wenku10/en-us/ebwin-do-not-speedup.png)
 
-The supported formats are currently EPWING and PLAIN format. ebz is also supported. However, for compressed version, using "Speed up index searching" will make the dictionary not work. So please disable the "speed up index searching option" for your ebz.
+
