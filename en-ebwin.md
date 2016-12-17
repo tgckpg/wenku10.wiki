@@ -22,8 +22,7 @@ Highlight the words and it will automatically search the words for you. There is
 The supported formats are currently EPWING and PLAIN format. ebz is also supported.
 
 #### Searches return 0 results all the time.
-For compressed version, using "Speed up index searching" will make the dictionary fail. Currently, I haven't figure out how to implements speed-up index yet. So try disabling speed-up via ebshrink:
-
+For compressed version, using "Speed up index searching" will make the dictionary fail. I haven't figure out how to implements speed-up index yet. So try disabling speed-up via ebshrink:
 ![Do not use speed up](https://tgckpg.github.io/wenku10/en-us/ebwin-do-not-speedup.png)
 
 
