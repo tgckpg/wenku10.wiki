@@ -23,6 +23,8 @@ The supported formats are currently EPWING and PLAIN format. ebz is also support
 
 #### Searches return 0 results all the time.
 For compressed version, using "Speed up index searching" will make the dictionary fail. I haven't figure out how to implements speed-up index yet. So try disabling speed-up via ebshrink:
+
+( ebshrink is available in EBWin4 at [official EBWin's website](http://ebstudio.info/) )
 ![Do not use speed up](https://tgckpg.github.io/wenku10/en-us/ebwin-do-not-speedup.png)
 
 
