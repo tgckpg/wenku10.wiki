@@ -1,6 +1,9 @@
 # EBWin
 EBWin is a dictionary format that is popular against Japan. There are many well known Japanese dictionary that is already available in EBWin's CATALOG format. Initially there were no known library for UWP application that could read the CATALOG format. So I decided to made one. Ported it from the original C library. And the was a very tedious task as it almost require me to rewrite the entire stuff.
 
+## Where can I find dictionaries?
+You can find them in [here](http://lmgtfy.com/?q=ebwin+dictionary+download).
+
 ## Install EBWin Dictionary
 Installing was easy. Just go to Settings -> EBWin. And click "Install new dictionary", after you finish selecting the CATOLOG directory. The program will automatically determine what format it is. If it could be installed. A "Confirm Install" butto will appeared. Just press it and you are done.
 
