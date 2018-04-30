@@ -12,4 +12,4 @@
   * [主題](en-appset-appr-theme)
   * [排版](en-appset-appr-layout)
 3. [語言](en-appset-language)
-4. [停用] 進階
+4. [進階](zh_tw-appset-advanced)
