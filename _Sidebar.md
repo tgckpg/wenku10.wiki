@@ -8,7 +8,7 @@
         * [Book Spiders](en-app-basic-book-spiders)
         * [Online Script Directory](en-app-basic-online-script-directory)
     * [Book Info View](en-app-basic-book-info-view)
-        * [MS Cognitive Service](en-app-basic-info-cognitive-serv)
+        * [Image Service](en-app-basic-info-cognitive-serv)
     * [Content Reader](en-app-basic-content-reader)
   * [Spider](en-spider)
   * [Spider - Advanced](en-spider-advanced)
